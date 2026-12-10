@@ -31,3 +31,5 @@ print(preco_dividido)
 
 preco_inteiro = 5.8//2
 print(preco_inteiro)
+
+idade_ori ="13"
