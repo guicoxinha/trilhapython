@@ -33,3 +33,17 @@ preco_inteiro = 5.8//2
 print(preco_inteiro)
 
 idade_ori ="13"
+print(type(idade_ori))
+idade_int = int (idade_ori)
+print(type(idade_int))
+a= float(input("Digite um numero"))
+b= float(input("Digite outro numero"))
+print(a+b)
+print(type(a))
+
+name = input("Write a name ")
+palavra1 = "Roberto"
+palavra2 = "Barbosa"
+print(palavra1, palavra2)
+print(palavra1, palavra2, end ="...\n")
+print(palavra1, palavra2, sep ="#")
